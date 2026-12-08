@@ -1,35 +1,57 @@
-<p align="center"><img src="og.png" width="720" alt="剪球啦 BadCut：一晚的球，一分不落"></p>
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">中文</a></p>
 
-# 剪球啦 BadCut
-
-**一晚的球，一分不落。** 录像丢给它就行：捡球、走来走去、聊天的部分都剪掉，只留打球，每一分的比分也帮你记好。全程在你自己的 Mac 上跑。
-
-- **全场带比分**：每一分左上角都有比分，像看转播；每局一个章节。
-- **精彩集锦**：最长的回合、最快的杀球，十五分钟看完。
-- **数据**：谁杀球最快、谁跑得最多、球都打到了哪儿。
-
-看看它做出来的东西：**[badcut.louisleng.com](https://badcut.louisleng.com/)**
-
-## 现在是内测
-
-软件还没有公开。想在开放试用时第一时间知道：点右上角 **Watch → Custom → Releases**，开放的那天会在这里发布，你会收到通知。
-
-有建议、想聊聊：开一个 [Issue](../../issues)，或者写信到 badcut@louisleng.com。
-
----
+<p align="center"><img src="assets/banner.en.png" width="720" alt="BadCut: a night of badminton, every point kept"></p>
 
 # BadCut
 
-**A night of badminton, every point kept.** Give it the recording: picking up shuttles, walking around and chatting are all cut, only the play stays, and it keeps the score of every point. It all runs on your own Mac.
-
-- **The whole night, with the score**: every point shows the score in the corner, the way a broadcast does; a chapter for each game.
-- **Highlights**: the longest rallies and the fastest smashes, fifteen minutes to watch.
-- **The numbers**: who smashed hardest, who ran the most, where the shuttles landed.
+**A night of badminton, every point kept.** Give it the recording. Picking up shuttles, walking around and chatting
+are all cut; only the play stays, and it keeps the score of every point for you. It all runs on your own Mac.
 
 See what it makes: **[badcut.louisleng.com/en/](https://badcut.louisleng.com/en/)**
 
+## What it makes
+
+- **The whole night, with the score.** Every point shows the score in the corner, the way a broadcast does. Each game
+  starts by telling you who is playing and ends with the result, and each game is a chapter you can jump to.
+- **Highlights.** The longest rallies and the fastest smashes of the night, already picked: ten to fifteen minutes to
+  watch, with a title card for each game and a fast smash's speed in the corner.
+- **The numbers.** Who smashed hardest, who ran the most, where the shuttles landed: one picture for the group chat,
+  an hour after the last game. Who hit each shot, and what kind, is kept too.
+
+## How it cuts
+
+<p align="center"><img src="assets/how-it-cuts.en.png" width="880" alt="A three-hour recording from December 1, 23 games, with its stretches of play marked, comes down to an 82-minute video with a chapter per game and the score on every point"></p>
+
+A night of doubles is mostly not badminton: in five matches we recorded, 71 % of the time was picking up shuttles,
+walking back and talking. BadCut finds the play by listening for the hits, following the shuttle, and watching where
+the four players stand: they wait crouched during a rally, take the serve stance before a serve, and stand up when the
+point is over. A point it is unsure of is never dropped; it is kept for you to look at.
+
+## The night's bests
+
+<p align="center"><img src="assets/nights-bests.en.png" width="880" alt="The night's bests for December 1, 19 doubles games: most wins, 8 games; hardest smash, 318 km/h, checked frame by frame; most ground covered, 200 m a game; the longest point, 37 shots in 31 seconds"></p>
+
+## How well it works
+
+Measured on recordings it never learned from, each one held out in turn:
+
+| | |
+|---|---|
+| Points found | 4,035 of 4,105 (98 %), 17 recordings (December 7) |
+| Score right at a serve, with the club's scoring app | 1,198 of 1,311 (91 %) (November 20) |
+| Time | a 2-hour video takes about 20 minutes on an M4 Max the first time |
+
+It is made for watching, not refereeing: every clip keeps a little before the serve and after the point, and you can
+fix what is left in a review page.
+
+## Your video stays on your Mac
+
+Everything runs on your own computer. Nothing is uploaded unless you choose to post a video to your own YouTube
+channel.
+
 ## In private beta
 
-The software is not public yet. To hear the day it opens: **Watch → Custom → Releases** at the top right. The release will be announced here.
+The software is not public yet. To hear the day it opens: **Watch → Custom → Releases** at the top right of this page.
+The release will be announced here.
 
 Suggestions and questions: open an [Issue](../../issues), or write to badcut@louisleng.com.
