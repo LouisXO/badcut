@@ -9,6 +9,9 @@ are all cut; only the play stays, and it keeps the score of every point for you.
 
 See what it makes: **[badcut.louisleng.com/en/](https://badcut.louisleng.com/en/)**
 
+<p align="center"><img src="assets/rally.en.gif" width="880" alt="One rally as BadCut sees it: the court, the four players as stick figures, the shuttle's path, each shot's type over the hitter and a smash's speed, the court from above, and a time line with the serve stance, the shots, the hit sounds and the clip it cuts"></p>
+<p align="center"><sub>One rally as BadCut sees it. All of it is computed; not a pixel of the video is used, and no one in it can be seen.</sub></p>
+
 ## What it makes
 
 - **The whole night, with the score.** Every point shows the score in the corner, the way a broadcast does. Each game
