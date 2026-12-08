@@ -20,7 +20,7 @@ See what it makes: **[badcut.louisleng.com/en/](https://badcut.louisleng.com/en/
 
 ## How it cuts
 
-<p align="center"><img src="assets/how-it-cuts.en.png" width="880" alt="A three-hour recording from December 1, 23 games, with its stretches of play marked, comes down to an 82-minute video with a chapter per game and the score on every point"></p>
+<p align="center"><img src="assets/how-it-cuts.en.png" width="880" alt="A three-hour recording from December 1, 23 games, with what it keeps marked, comes down to an 82-minute video with a chapter per game and the score on every point"></p>
 
 A night of doubles is mostly not badminton: in five matches we recorded, 71 % of the time was picking up shuttles,
 walking back and talking. BadCut finds the play by listening for the hits, following the shuttle, and watching where
@@ -39,7 +39,7 @@ Measured on recordings it never learned from, each one held out in turn:
 |---|---|
 | Points found | 4,035 of 4,105 (98 %), 17 recordings (December 7) |
 | Score right at a serve, with the club's scoring app | 1,198 of 1,311 (91 %) (November 20) |
-| Time | a 2-hour video takes about 20 minutes on an M4 Max the first time |
+| Time, on an M4 Max | a 3-hour 1080p night: about 51 minutes to read it, 38 more to make the videos (December 2026) |
 
 It is made for watching, not refereeing: every clip keeps a little before the serve and after the point, and you can
 fix what is left in a review page.
